@@ -1,0 +1,9 @@
+# Ignore compiled output directories
+build/
+classes/
+*.class
+
+# (Optional) If you later decide you don't want to track Eclipse-specific settings:
+# .project
+# .classpath
+# .settings/
